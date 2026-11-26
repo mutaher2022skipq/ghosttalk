@@ -126,7 +126,7 @@ From the repository root:
 ```powershell
 pip install -r requirements.txt
 
-# Run the automated tests (119 tests)
+# Run the automated tests (123 tests)
 python -m pytest tests -q
 
 # Start the app
@@ -172,7 +172,7 @@ See `android/README.md` for details.
 python -m pytest tests -q
 ```
 
-The suite has 119 tests (unit, DSP, integration, AI scorer and Hypothesis property tests). It needs no microphone or speaker: audio paths use simulated capture or direct function calls. Android code has no automated tests.
+The suite has 123 tests (unit, DSP, integration, AI scorer and Hypothesis property tests). It needs no microphone or speaker: audio paths use simulated capture or direct function calls. Android code has no automated tests.
 
 ---
 

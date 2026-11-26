@@ -38,7 +38,7 @@ There is no networking code in either app, and the Android app does not request 
 ## Accomplishments
 
 - Text and voice messages work between a Windows laptop and an Android phone without any network.
-- 119 automated tests, including Hypothesis property tests for framing, crypto, FEC, voice packetizing and sessions. They run without a microphone or speaker.
+- 123 automated tests, including Hypothesis property tests for framing, crypto, FEC, voice packetizing and sessions. They run without a microphone or speaker.
 - A property test found a real data-loss bug in the bit interleaver; we fixed the code and kept a regression test.
 
 ## What we learned

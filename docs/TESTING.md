@@ -1,7 +1,7 @@
 # GhostTalk Testing Guide
 
 ## 1. Automated Unit & Integration Tests
-Run the complete automated test suite using `pytest` (119 tests, about 45 s, no microphone or speaker needed):
+Run the complete automated test suite using `pytest` (123 tests, about 45 s, no microphone or speaker needed):
 
 ```powershell
 python -m pytest tests -q -p no:cacheprovider

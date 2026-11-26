@@ -17,6 +17,6 @@ What if the network is gone? GhostTalk lets a Windows laptop and an Android phon
 - Push-to-talk voice messages with our own 1,100 bit/s codec
 - No networking code at all
 
-Built with Kiro: steering files kept the Python and Kotlin apps byte-compatible, a hook ran our 119 tests on every save, and a Hypothesis property test found a real bug in our interleaver.
+Built with Kiro: steering files kept the Python and Kotlin apps byte-compatible, a hook ran our 123 tests on every save, and a Hypothesis property test found a real bug in our interleaver.
 
 [repo link]
