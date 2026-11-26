@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Run pytest on Python save",
+  "description": "Runs the GhostTalk test suite whenever a Python file is saved and reports the result.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["**/*.py"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A Python file was just saved. Run the test suite from the workspace root with `python -m pytest tests -q -p no:cacheprovider`. If `python` is not on PATH, use the Anaconda interpreter (for example `C:\\Users\\<user>\\anaconda3\\python.exe`). Report the result in two lines at most: the pass/fail counts, and for each failure the test name and the one-line reason. If tests fail, say whether the saved file likely caused it. Do not edit files and do not start any other work unless the user asks."
+  }
+}

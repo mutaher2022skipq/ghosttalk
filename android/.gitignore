@@ -1,0 +1,17 @@
+# Android Studio / Gradle
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+
+# Machine-specific SDK path (use local.properties.template)
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties

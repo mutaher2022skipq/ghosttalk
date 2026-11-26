@@ -1,0 +1,3 @@
+# Rename this file to local.properties and set your SDK path
+# Android Studio usually creates this automatically.
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk

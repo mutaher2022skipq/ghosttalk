@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghosttalk"
+version = "1.0.0"
+description = "Production-Oriented Offline Voice and Data Communication System Using Sound and Light"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "GhostTalk Engineering Team"}
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "cryptography>=41.0.0",
+    "PySide6>=6.5.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+audio = [
+    "sounddevice>=0.4.6",
+]
+dev = [
+    "pytest>=7.4.0",
+    "ruff>=0.1.0",
+    "pyinstaller>=6.0.0",
+]
+
+[project.scripts]
+ghosttalk = "main:main"

@@ -1,0 +1,39 @@
+# GhostTalk .gitignore
+# Note: .kiro/ (steering, hooks, specs) is part of the project and must be committed.
+
+# Build output
+build/
+dist/
+dist.zip
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+pytest_out.txt
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local machine config
+.env
+.env.*
+*.jks
+*.keystore
+local.properties
+.ghosttalk_settings.json
+
+# Android / Gradle
+android/.gradle/
+android/**/build/
+
+# Local scratch files
+.apk_build.log
+.apk_tail.txt
+.render_home.py
+# IDEs
+.idea/
+.vscode/
